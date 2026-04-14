@@ -4,7 +4,7 @@
 
 ## Overview
 
-<img src="../../../Source/images/HCUS.png" width="100%">
+<img src="../images/HCUS.png" width="100%">
 
 **Plug-n-Play Embedded Systems - an Absolute Necessity for Next-Level LBE:**
 

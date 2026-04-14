@@ -4,7 +4,7 @@
 
 ## Overview
 
-<img src="../../../Source/images/child-shield.png" width="100%">
+<img src="../images/child-shield.png" width="100%">
 
 The Child Shield is a simplified derivative of the Universal Shield (HCUS). It keeps the same ESP32-S3 parent ECU pin map and Ethernet PHY but reduces the aux bus to **one** RJ45 port and drops CAN entirely. The goal is to provide a tiny, inexpensive parent/child hybrid board for installations that only need a single downstream device or a dedicated “mini HCUS” inside a prop or remote enclosure.
 
