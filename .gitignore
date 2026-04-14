@@ -1,0 +1,9 @@
+# KiCAD / tooling
+*.lck
+*~*.lck
+fp-info-cache
+*-backups/
+
+# OS / editor
+.DS_Store
+Thumbs.db
